@@ -1,0 +1,17 @@
+Jumlah baris: 6
+Jumlah kata: 115
+5 kata paling sering:
+  indonesia: 4
+  dalam: 4
+  yang: 4
+  di: 4
+  ai: 4
+Jumlah huruf vokal: 361
+Jumlah huruf konsonan: 492
+
+Grafik frekuensi kata:
+indonesia  ####
+dalam      ####
+yang       ####
+di         ####
+ai         ####
